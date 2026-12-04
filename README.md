@@ -97,7 +97,7 @@ IMPORTANT
   Results depend on your hardware and game.
 
 
-==================================================
+
               OPTIMIZTWEAK
           Optimize Your Experience
-==================================================
+
